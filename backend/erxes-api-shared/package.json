@@ -23,12 +23,12 @@
     "tsx": "^4.19.3"
   },
   "dependencies": {
-    "@apollo/server": "^4.11.3",
+    "@apollo/server": "^5.5.0",
     "@apollo/subgraph": "^2.9.3",
     "@elastic/elasticsearch": "7",
     "@sniptt/guards": "^0.2.0",
     "@trpc/client": "^11.0.0",
-    "@trpc/server": "^11.0.0",
+    "@trpc/server": "^11.8.0",
     "bullmq": "^5.40.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
@@ -45,7 +45,7 @@
     "strip-ansi": "^6.0.1",
     "tslib": "^2.3.0",
     "zod": "3.23.8",
-    "express-rate-limit": "^6.11.0",
+    "express-rate-limit": "^7.0.0",
     "node-fetch": "^2.6.7",
     "helmet": "^8.1.0"
   },
